@@ -1,0 +1,6 @@
+Fun Finder is an app that randomly picks activities for the user to do.  Any user without an account could only use the randomizer feature of this app.  If a user has an account, then they will have access to the other features which includes:
+
+1. Creating a user's page,
+1. Connecting with other users to hangout with
+1. Posting about their hangout experience
+1. Saving hangout ideas
