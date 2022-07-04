@@ -1,0 +1,32 @@
+# MVP List
+
+1. Hosting on Heroku - 0.5 Day
+
+2. New account creation, login, and guest/demo login(User Auth) - 2 Day
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users will be limited to certain features without logging in
+
+3. Destination/Place Randomizer(Homepage) - 2 Days
+* Randomly select activities for users to do with someone.
+* Users will be able to use randomizer on homepage
+
+4. Google Maps API Implementation -2 Days
+* Use google Maps API(places) to find places that corresponds to the activity selected by the randomizer.  
+
+5. User's Profile(Crud Feature) - 2 Days
+* Users will be able to create and update their user's page
+* Users will be able to delete their account
+
+6. Connect/Hangout Request - 1 Day
+* Users will be able to search for other members with the same preference. 
+* Users would be able to connect with other users to hangout
+
+7. User's Preference/Activity Categories - 2 Days
+* Users will be able to select their activity-type preferences.
+* Randomizer will choose from user's preferences.  
+
+8. User's experience - 1 Day
+* Users will be able to post about their experience.  
+
+9. Production README  - 0.5 Day
