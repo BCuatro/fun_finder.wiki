@@ -1,0 +1,12 @@
+## Members
+. David-Allen Asencio
+. Eric Balfour 
+. Alisher Podavonov
+
+## Roles
+. David-Allen Asencio - Backend Developer
+* MVPs: Hangout Request, User's Preference, Google API Implementation(Co)
+. Eric Balfour - Frontend Developer
+* MVPs: User Auth, User's Profile, User's Experience
+. Alisher Podavonov - Flex Developer/Team Lead
+* MVPs Place Randomizer, Google API Implementation (Co)
